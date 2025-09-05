@@ -1,0 +1,124 @@
+/* Reset margins/paddings for consistency */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f8;
+  color: #1f2937;
+}
+
+/* Navbar container */
+.menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2.5rem;
+  background-color: #4381b0;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo/Left section */
+.leftmenu a {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #111827;
+  text-decoration: none;
+  border-radius: 0.5rem;
+  padding: 0.3rem 0.8rem;
+  transition: background-color 0.3s;
+}
+
+.leftmenu a:hover {
+  background-color: #f3f4f6;
+}
+
+/* Right menu section */
+.items {
+  display: flex;
+  align-items: center;
+}
+
+/* Navigation links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+/* Nav buttons and links */
+.nav-links li button,
+.nav-links li a {
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 9999px;
+  background-color: transparent;
+  cursor: pointer;
+  
+  color: #1e61ce;
+  
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.nav-links li button:hover,
+.nav-links li a:hover {
+  background-color: #e5e7eb;
+  color: #111827;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Active view button style (optional if you track it) */
+.nav-links li .active {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+/* Content container */
+.main-content {
+  
+  background-color: #f9fafb;
+  min-height: calc(100vh - 80px);
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+/* Subtle fade-in effect */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .nav-links {
+    flex-direction: column;
+    gap: 1rem;
+    background-color: #ffffff;
+    position: absolute;
+    top: 64px;
+    right: 1.5rem;
+    padding: 1rem;
+    border-radius: 1rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    display: none; /* You can toggle this with state for mobile menu */
+  }
+
+  .menu {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

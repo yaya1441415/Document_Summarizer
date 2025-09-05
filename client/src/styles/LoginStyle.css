@@ -1,0 +1,78 @@
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     height: 100vh;
+    width: 100vw; /* Add this */
+    height: 100vh;
+    background: linear-gradient(135deg, #050362, #95aebb);
+} 
+.login-container {
+    background: rgba(57, 49, 49, 0.15);
+    padding: 70px;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(8px);
+    text-align: center;
+    max-width: 360px;
+    width: 100%;
+    height: 55%;
+}
+
+.title {
+    color: #fff;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.describe{
+    color: #ddd;
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+input{
+  width: 70%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  margin-bottom: 25px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+input:focus {
+    background: rgba(255, 255, 255, 0.2);
+    color: rgb(0, 0, 0);
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #005eff;
+    border:#01080a;
+    margin-top: 28px;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: #e67b02;
+}
+
+.forgot{
+    margin-top: 10px;
+    
+}
+.forgot-link {
+    color: #000000;
+    text-decoration: none; /* optional */
+}
+
+.forgot-link:hover {
+    color: #aca5a5; /* optional hover effect */
+}

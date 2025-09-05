@@ -1,0 +1,174 @@
+/* General body styling */
+body, html {
+  background: linear-gradient(135deg, #fdfdfd, #ffffff);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  color: #333;
+}
+
+/* Page container spacing */
+.p-4 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10%;
+  flex-direction: column;
+  text-align: center;
+}
+
+/* Welcome text */
+.welcom {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  font-size: 2.2rem;
+  font-style: italic;
+  font-weight: 600;
+  color: #2563eb; /* Tailwind's blue-600 */
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* Drag & drop area */
+.drag-drop-area {
+  margin: 50px auto;
+  padding: 50px;
+  border: 3px dashed #2563eb;
+  background-color: #86c4e5;
+  border-radius: 16px;
+  text-align: center;
+  transition: border 0.3s ease, background-color 0.3s ease,
+    transform 0.3s ease;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+  max-width: 600px;
+}
+
+.drag-drop-area:hover {
+  transform: translateY(-4px);
+}
+
+.drag-drop-area.active {
+  background-color: #cfd4db;
+  border-color: #1d4ed8;
+}
+
+/* Instructions inside drop area */
+.drag-drop-area p {
+  font-size: 1rem;
+  color: #555;
+  margin-top: 12px;
+}
+
+.instruction {
+  font-size: 1.1rem;
+  color: #333;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+/* Hidden file input */
+.input {
+  display: none;
+}
+
+/* Upload button */
+.button_input {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 26px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 14px rgba(79, 70, 229, 0.25);
+}
+
+.button_input:hover {
+  background: linear-gradient(135deg, #e8e9eb, #4338ca);
+  transform: scale(1.05);
+}
+
+.button_input:active {
+  transform: scale(0.97);
+}
+
+/* Modal overlay */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(17, 24, 39, 0.6); /* dark glassy overlay */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 60px;
+  z-index: 9999;
+}
+
+/* Modal box */
+.modal-content {
+  max-width: 640px;
+  width: 90%;
+  background: #54779f;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  max-height: 80vh;
+  gap: 16px;
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Modal buttons */
+.save-btn,
+.close-btn {
+  padding: 10px 22px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: transform 0.2s ease;
+}
+
+.save-btn {
+  background: #2563eb;
+  color: white;
+  margin-right: 10px;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+}
+
+.save-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.close-btn {
+  background-color: #e5e7eb;
+  color: #111827;
+}
+
+.close-btn:hover {
+  background-color: #d1d5db;
+  transform: translateY(-2px);
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,30 @@
+you upload a document  you get summary summary is saved.
+
+
+searchable summary 
+
+
+total docs uploaded
+
+Most summarized topic
+
+Average summary length
+
+
+learnable to put in kindle:
+
+Express doesn't handle file uploads by default. when you upload a file using form with
+enctype="multipart/form-data" (fomData in js does automatically), the request body contains binary data +metadata.
+
+Only multer can parse file uploads, the middleware hooks into the request and processes the file upload, making req.file available.
+
+Multer is not part of Express.js; it only works with multipart/form-data (used in <form enctype="multipart/form-data">).
+It doesn't handle non-file fields by default; it can be customized.
+
+mammoth library: 
+lightweight Node.js and browser-based library
+Extract text, formatting, and images from .docx files
+converts DOCX to HTML, Markdown, or plain text.
+
+
+
